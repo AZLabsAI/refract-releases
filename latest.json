@@ -1,9 +1,9 @@
 {
   "windows": {
-    "version": "2.0.5",
-    "url": "https://github.com/AZLabsAI/refract-releases/releases/download/windows-v2.0.5/Refract-Setup-2.0.5-win-x64.exe",
-    "sha256": "ed23068010cd47593b2c4d30f5b962f47794c1e435628a0e556b7cdfa4b1064c",
-    "notes": "- No notice is shown when Refract cannot confirm a paste that was sent.\n\nWindows-only release."
+    "version": "2.1.0",
+    "url": "https://github.com/AZLabsAI/refract-releases/releases/download/windows-v2.1.0/Refract-Setup-2.1.0-win-x64.exe",
+    "sha256": "66d7d0d255bb13332f411440a6f303ae68f5f546f8f2c3e8cf1154f0e84fa22a",
+    "notes": "Sharper activity lights, improved settings and history, more reliable text capture and paste, and offline voice commands with a compatible Windows recognizer."
   },
   "mac": {
     "version": "2.0.2",
