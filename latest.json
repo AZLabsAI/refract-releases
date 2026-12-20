@@ -6,10 +6,10 @@
     "notes": "Sharper activity lights, improved settings and history, more reliable text capture and paste, and offline voice commands with a compatible Windows recognizer."
   },
   "mac": {
-    "version": "2.0.2",
-    "url": "https://github.com/AZLabsAI/refract-releases/releases/download/mac-v2.0.2/Refract-2.0.2-mac.zip",
-    "sha256": "656b06623aea7df532b7b4ab87bfb95c76ab730e20522641775568084200e1a4",
-    "notes": "Bridge release: point Mac updater to GitLab (azlabs-ai/refract-releases)."
+    "version": "2.1.0",
+    "url": "https://github.com/AZLabsAI/refract-releases/releases/download/mac-v2.1.0/Refract-2.1.0-mac.zip",
+    "sha256": "3be2a6f4f75a55a0b9dd68e334cddd0b431412367fbb293392abcecc1a1698e2",
+    "notes": "Improved notch hover and activity lights, clearer settings at larger text sizes, safer paste recovery and more reliable Wispr vocabulary updates."
   },
   "linux": {
     "version": "2.1.0",
