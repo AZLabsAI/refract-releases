@@ -12,9 +12,9 @@
     "notes": "Bridge release: point Mac updater to GitLab (azlabs-ai/refract-releases)."
   },
   "linux": {
-    "version": "2.0.0",
-    "url": "https://github.com/AZLabsAI/refract-releases/releases/download/linux-v2.0.0/refract-2.0.0-linux.tar.gz",
-    "sha256": "b2ff785498f22260655a7933a38dde3c26c69845b806cc7d6f5916fb9a9fbb6f",
-    "notes": "Refract 2.0.0: new Settings and Home, badges and levels, presets and app rules, themes, insights, rewrites that do not fail, a notch handle that stays hidden until you reach for it, light strips on Windows and Linux. Full notes in docs/releases/2.0.0.md"
+    "version": "2.1.0",
+    "url": "https://github.com/AZLabsAI/refract-releases/releases/download/linux-v2.1.0/refract-2.1.0-linux.tar.gz",
+    "sha256": "d0f413a5bdd0f98ec6a639ae7981d41c27862c028cbec21f1d9f80080193c27f",
+    "notes": "Updated settings and history, clearer activity lights, Wispr vocabulary support, optional local OCR and offline voice commands."
   }
 }
